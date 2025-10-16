@@ -1,0 +1,17 @@
+{
+  "plates": [1.25, 1.5, 2, 2.5, 5],
+  "gear": [
+    {
+      "name": "Dumbbell",
+      "type": "dumbbell",
+      "baseWeight": 0.5,
+      "slots": 3
+    },
+    {
+      "name": "Barbell",
+      "type": "barbell",
+      "baseWeight": 6,
+      "slots": 4
+    }
+  ]
+}
